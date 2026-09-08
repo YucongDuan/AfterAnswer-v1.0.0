@@ -1,44 +1,23 @@
-# AfterAnswer v1.0.0 交付说明 / Delivery Guide
+# AfterAnswer-v1.0.0
 
-## 中文
+Created by Yucong Duan (段玉聪).
 
-这不是第364个仓库。系统用于把现有 `Open-Evidence-to-Value-Commercialization-and-Paid-Pilot-Studio` 仓库原地改造成AfterAnswer，旧文件保存在同一仓库的`legacy/`目录，迁移脚本不自动Push、不自动更名。
+Transform existing commercial front door into AfterAnswer v1.0.0
 
-### 最短执行
+[Original-language documentation](README.zh-CN.md)
 
-```bash
-unzip AfterAnswer_v1.0.0_原地迁移零信任开源系统.zip
-python afteranswer/migration/apply_to_existing_repo.py /path/to/Open-Evidence-to-Value-Commercialization-and-Paid-Pilot-Studio
-```
+## Explore the project
 
-人工审阅后：
+The original documentation retains the detailed methods, examples, commands and contributor information. Use it alongside this English overview.
 
-```bash
-git add -A
-git commit -m "Transform existing commercial front door into AfterAnswer v1.0.0"
-git push
-```
+### Delivery packages
 
-随后可在GitHub Settings中把**现有仓库**更名为`afteranswer`，重新配置项目Pages。仓库数量不增加。
+- [AfterAnswer_原地改造363仓库压缩与零信任发布完整交付包_v1.0.0.zip](AfterAnswer_%E5%8E%9F%E5%9C%B0%E6%94%B9%E9%80%A0363%E4%BB%93%E5%BA%93%E5%8E%8B%E7%BC%A9%E4%B8%8E%E9%9B%B6%E4%BF%A1%E4%BB%BB%E5%8F%91%E5%B8%83%E5%AE%8C%E6%95%B4%E4%BA%A4%E4%BB%98%E5%8C%85_v1.0.0.zip)
 
-### 系统包含
+Extract a delivery archive before following its bundled instructions. Versioned packages may retain their original interface language.
 
-- 一分钟中英文网页产品；
-- 标准库Python CLI、Wheel和Standalone PYZ；
-- 结果收据Schema与5个正/负/待观察示例；
-- 稳定来源URN、NOTICE、CITATION、CODEOWNERS和发行证明；
-- 零信任威胁模型与协作协议；
-- 付费试点、验证标记和赞助防火墙；
-- 363仓库压缩器与新仓库阻断门；
-- 原地迁移、旧文件备份、迁移收据和回滚基础；
-- 维护者生命能量预算。
+## License
 
-## English
+[License and copyright notices](LICENSE)
 
-AfterAnswer is an in-place transformation of the existing commercial-front-door repository, not repository 364. The migration tool preserves tracked legacy files, writes a migration receipt, installs and tests the system, and never pushes or renames automatically.
-
-```bash
-python afteranswer/migration/apply_to_existing_repo.py /path/to/existing-repository
-```
-
-After review, commit and push. Optionally rename the existing GitHub repository to `afteranswer` and reconfigure project Pages.
+[Research profile](https://github.com/YucongDuan) · [Project directory](https://github.com/YucongDuan/YucongDuan/blob/main/REPOSITORY_DIRECTORY.md)
